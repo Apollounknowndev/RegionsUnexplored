@@ -377,7 +377,7 @@ public interface RUBlocks {
     /*-----------------OCEAN_BLOCKS-----------------*/
     //HYACINTH_BLOCKS
     Supplier<Block> HYACINTH_LAMP = register("hyacinth_lamp", p -> new HyacinthLampBlock(postProcessed(p).noOcclusion().instabreak().sound(SoundType.DECORATED_POT).emissiveRendering((bs, br, bp) -> true).lightLevel(s -> 14)));
-    Supplier<Block> HYACINTH_BLOOM = register("hyacinth_bloom", p -> new SeagrassBlock(postProcessed(p).replaceable().noCollission().instabreak().sound(SoundType.WET_GRASS).emissiveRendering((bs, br, bp) -> true).lightLevel(s -> 9)));
+    Supplier<Block> HYACINTH_BLOOM = register("hyacinth_bloom", p -> new HyacinthBloomBlock(postProcessed(p).replaceable().noCollission().instabreak().sound(SoundType.WET_GRASS).emissiveRendering((bs, br, bp) -> true).lightLevel(s -> 9)));
     Supplier<GlowLichenBlock> HYACINTH_FLOWERS = register("hyacinth_flowers", p -> new GlowLichenBlock(postProcessed(p).replaceable().mapColor(MapColor.GLOW_LICHEN).noCollission().strength(0.2F).sound(SoundType.GLOW_LICHEN).emissiveRendering((bs, br, bp) -> true).lightLevel(s -> 8)));
     Supplier<Block> TALL_HYACINTH_STOCK = register("tall_hyacinth_stock", p -> new TallHyacinthStockBlock(postProcessed(p).noCollission().instabreak().sound(SoundType.WET_GRASS).emissiveRendering((bs, br, bp) -> true).lightLevel(s -> 12)));
     //SMOULDERING_WOODLAND_BLOCKS
